@@ -10,6 +10,9 @@ This is where you either put the guide for deployment or the links to the guide 
 
 This is where you put the links for the developers for your project.  
 
+### Dependencies 
+1. uv
+
 ## AI Policy 
 
 If you have an AI policy here is a good spot to put it. 
