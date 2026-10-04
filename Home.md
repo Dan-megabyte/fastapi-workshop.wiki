@@ -13,7 +13,7 @@ This is where you put the links for the developers for your project that they ne
 * [Naming Conventions](https://github.com/Dan-megabyte/fastapi-workshop/wiki/Naming-Convetion)
 
 ### Dependencies 
-1. uv
+1. [uv](https://docs.astral.sh/uv/getting-started/installation/)
 
 ## AI Policy 
 
