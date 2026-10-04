@@ -10,6 +10,8 @@ This is where you either put the guide for deployment or the links to the guide 
 
 This is where you put the links for the developers for your project.  
 * [Developer Deployment](https://github.com/Dan-megabyte/fastapi-workshop/wiki/Developer-Deployment)
+* [Naming Conventions](https://github.com/Dan-megabyte/fastapi-workshop/wiki/Naming-Convetion)
+
 ### Dependencies 
 1. uv
 
