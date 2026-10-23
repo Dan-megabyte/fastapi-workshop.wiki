@@ -1,6 +1,6 @@
 [Home](https://github.com/Dan-megabyte/fastapi-workshop/wiki)
 
-For Users:
+[For Users](https://github.com/Dan-megabyte/fastapi-workshop/wiki#for-users):
 
 For Developers:
 * [Developer Deployment](https://github.com/Dan-megabyte/fastapi-workshop/wiki/Developer-Deployment)
